@@ -1,0 +1,11 @@
+BASE_PACKAGES=(
+	git
+	neovim 
+	tmux
+	stow 
+	tree
+	btop
+	spice-vdagent
+	unzip
+	curl
+)

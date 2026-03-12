@@ -1,0 +1,10 @@
+I3_PACKAGES=(
+	xinit
+	i3-wm
+	feh
+	polybar
+	rofi
+	picom
+	alacritty
+	thunar
+)
