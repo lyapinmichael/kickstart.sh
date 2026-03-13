@@ -1,4 +1,5 @@
 BASE_PACKAGES=(
+	sudo
 	git
 	neovim 
 	tmux
