@@ -3,6 +3,7 @@ I3_PACKAGES=(
 	network-manager
 	xinit
 	xclip
+	xrandr
 	i3-wm
 	feh
 	polybar
