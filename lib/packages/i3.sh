@@ -1,5 +1,8 @@
 I3_PACKAGES=(
+	xserver-xorg
+	network-manager
 	xinit
+	xclip
 	i3-wm
 	feh
 	polybar
@@ -7,4 +10,7 @@ I3_PACKAGES=(
 	picom
 	alacritty
 	thunar
+	udisks2
+	gvfs
+	gvfs-backends
 )
